@@ -1,3 +1,12 @@
+
+
+/**
+ * @param {object} props
+ * @param {string} props.image - URL pemangilan img dari API
+ * @param {string} props.name - URL pemanggilan nama dari API
+ * @returns
+ */
+
 const Card = ({ image, name }) => {
   return (
     <div className="grid place-items-center gap-6 bg-white rounded-lg shadow-md overflow-hidden">

@@ -1,3 +1,11 @@
+/**
+ * @param {object} props
+ * @property {ReactNode} onChange
+ * @property {ReactNode} onSubmit 
+ * @property {ReactNode} onClick - click search character
+ * @returns 
+ */
+
 const SearchInput = ({setSearch, onClick}) =>{
     return (
       <div className="flex justify-center items-center my-8">

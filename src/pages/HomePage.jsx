@@ -3,6 +3,14 @@ import SearchInput from '../components/SearchInput';
 import Card from '../components/Card';
 import { Link } from 'react-router-dom';
 
+/**
+ * Props untuk komponen HomePage
+ * @typedef {Object} HomePageProps
+ * @property {Array<Character>} users - Daftar semua karakter dari API
+ * @property {string} search - Input pencarian dari user
+ * @property {Array<Character>} filter - Daftar karakter yang sudah difilter
+ */
+
 const HomePage = () => {
   const [users, setUsers] = useState([]);
   const [search, setSearch] = useState("");

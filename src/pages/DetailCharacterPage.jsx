@@ -1,9 +1,13 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
+ /**
+   * 
+   * @type {[Object, Function]} State untuk menyimpan data karakter
+   */
 
 const DetailCharacterPage = () => {
   const { id } = useParams();
-  const [character, setCharacter] = useState(null);
+  const [character, setCharacter] = useState([]);
 
   useEffect(() => {
     async function getDataCharacter() {
